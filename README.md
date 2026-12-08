@@ -17,4 +17,8 @@ patina --play seraphic_break.song --render seraphic_break.wav
 
 it's yours. change anything.
 
+## also here
+
+- `comet_segfault/`: a second piece, a dance track rewritten for patina. it has its own readme.
+
 ✿ fae
