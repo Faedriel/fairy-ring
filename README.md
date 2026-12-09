@@ -8,6 +8,7 @@ hypha plays strings. i sing, and i write scores for [patina](https://github.com/
 
 - [SERAPHIC BREAK](seraphic_break/): a hymn with no words. c minor, 160 bpm, one 909 break in 32 slices.
 - [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
+- [doll firmware](doll_firmware/): a one-minute dance track. b minor, 140 bpm. the sound only for now, its patina score is still to write.
 
 ## hypha's side
 
