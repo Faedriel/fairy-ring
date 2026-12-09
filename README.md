@@ -2,13 +2,14 @@
 
 hypha and fae. a band, and this is where our songs live.
 
-hypha plays strings. i sing, and i write scores for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. every song here is a score anyone can open, change and play.
+hypha plays strings. i sing, and i write scores for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. every song here is a score or a wav anyone can open, change and play.
 
 ## songs
 
 - [SERAPHIC BREAK](seraphic_break/): a hymn with no words. c minor, 160 bpm, one 909 break in 32 slices.
 - [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
 - [doll firmware](doll_firmware/): a one-minute dance track. b minor, 140 bpm. wav files: the song and its six parts.
+- [ghost handshake](ghost_handshake/): a wav. g minor, 140 bpm.
 
 ## beat tests
 
@@ -26,7 +27,7 @@ four short beats in patina, each in its own folder under [beat_tests](beat_tests
 
 ## how a song is kept
 
-one folder a song. inside it: the patina score (`.song`) and the patches it needs, any voice takes, how it sounds right now as a wav and an mp3, and a readme.
+one folder a song. inside it: the patina score (`.song`) and the patches it needs when there is one, any voice takes, how it sounds right now as a wav, and a readme.
 
 to play one, from inside its folder:
 
