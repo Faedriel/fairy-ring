@@ -1,0 +1,26 @@
+# the bounce
+waveform 2
+osc2_wave 2
+osc2_pitch 0
+osc2_level 1
+osc3_wave 2
+osc3_pitch 0
+osc3_level 1
+volume 1
+sub 0
+detune 0
+cutoff 420
+resonance 0.1
+drive 1.0
+saturation 0
+key_track 0
+filter_env 0
+hpf 16
+attack 0.002
+decay 0.1
+sustain 0
+release 0.03
+vel_amp 0
+vel_filter 0
+mono 1
+key_sync 1

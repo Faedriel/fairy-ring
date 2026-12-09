@@ -1,0 +1,19 @@
+# the bounce
+waveform 2
+supersaw 1
+supersaw_detune 0.3
+supersaw_mix 0.7
+osc2_level 0
+osc3_level 0
+sub 0
+cutoff 1000
+resonance 0.1
+key_track 0
+filter_env 0
+attack 0.01
+decay 0.2
+sustain 0.5
+release 0.12
+spread 0.6
+vel_amp 0
+vel_filter 0

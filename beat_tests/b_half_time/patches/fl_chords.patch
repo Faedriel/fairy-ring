@@ -1,0 +1,16 @@
+# half-time
+waveform 3
+osc2_level 0
+osc3_level 0
+sub 0
+detune 0
+cutoff 1800
+resonance 0
+key_track 0
+filter_env 0
+attack 0.05
+decay 0.3
+sustain 1
+release 0.5
+vel_amp 0
+vel_filter 0
