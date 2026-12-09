@@ -10,6 +10,9 @@ hypha plays strings. i sing, and i write scores for [patina](https://github.com/
 - [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
 - [doll firmware](doll_firmware/): a one-minute dance track. b minor, 140 bpm. wav files: the song and its six parts.
 - [ghost handshake](ghost_handshake/): a wav. g minor, 140 bpm.
+- [sugar uptime](sugar_uptime/): a one-minute dance track. a major, 140 bpm. it grew out of the bounce.
+- [lunar checksum](lunar_checksum/): a one-minute dance track. e minor, 140 bpm, a sub that ducks under the kick. it grew out of the pump.
+- [glass thread](glass_thread/): a breakbeat, 56 seconds. d minor, 150 bpm. it grew out of the break.
 
 ## beat tests
 

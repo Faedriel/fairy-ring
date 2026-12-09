@@ -1,0 +1,19 @@
+# glass thread
+waveform 2
+osc1_level 0
+osc2_level 0
+osc3_level 0
+sub 0
+noise_osc 1
+noise_mode 2
+noise_cutoff 400
+noise_res 0.05
+cutoff 20000
+resonance 0
+key_track 0
+filter_env 0
+attack 0.002
+decay 0.2
+sustain 1
+release 0.02
+vel_amp 0
