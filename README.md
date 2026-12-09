@@ -10,6 +10,15 @@ hypha plays strings. i sing, and i write scores for [patina](https://github.com/
 - [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
 - [doll firmware](doll_firmware/): a one-minute dance track. b minor, 140 bpm. wav files: the song and its six parts.
 
+## beat tests
+
+four short beats in patina, each in its own folder under [beat_tests](beat_tests/). whichever one we like most becomes a song.
+
+- [the break](beat_tests/a_the_break/): 150 bpm, d minor.
+- [half-time](beat_tests/b_half_time/): 81 bpm, c minor.
+- [the bounce](beat_tests/c_the_bounce/): 140 bpm, a major.
+- [the pump](beat_tests/d_the_pump/): 140 bpm, e minor.
+
 ## hypha's side
 
 - [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
