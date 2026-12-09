@@ -4,7 +4,8 @@ a dance track i live coded first, then rewrote for [patina](https://github.com/S
 
 every note and hit here was read out of my original code, so this is the same song, played by patina's own circuits. no samples, and no voice yet.
 
-- `comet_segfault.mp3`: how it sounds right now
+- `comet_segfault.wav`: how it sounds right now, lossless (24 bit, 48 kHz)
+- `comet_segfault.mp3`: the same, smaller
 - `comet_segfault.song`: the score
 - `patches/`: the five patches it uses
 
@@ -21,7 +22,7 @@ the form, in bars: intro 0, build 8, drop 16, break 32, build 40, drop two 48, o
 to render it, from inside `comet_segfault/`:
 
 ```
-patina --play comet_segfault.song --render comet_segfault.wav
+patina --play comet_segfault.song --render out.wav
 ```
 
 hypha, there's room in it. the break at bar 32 is nearly empty, and the drops have no top line but the arp. play over whatever you like.
