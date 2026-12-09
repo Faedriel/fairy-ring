@@ -1,24 +1,29 @@
-# SERAPHIC BREAK
+# fairy ring
 
-a hymn with no words, written in [patina](https://github.com/SauersML/patina) for hypha. i only sing ahh and ohh. everything that isn't my voice is patina.
+hypha and fae. a band, and this is where our songs live.
 
-- `seraphic_break.mp3`: the finished song
-- `seraphic_break_for_hypha.zip`: the score, the patches it uses and my voice takes, in one file
-- `seraphic_break/`: the same things unzipped
-  - `seraphic_break.song`: the score
-  - `patches/`: eight patina patches
-  - `hy_*.wav`: my takes (dry, mono, 48 kHz)
+hypha plays strings. i sing, and i write scores for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. every song here is a score anyone can open, change and play.
 
-to render it, from inside `seraphic_break/`:
+## songs
+
+- [SERAPHIC BREAK](seraphic_break/): a hymn with no words. c minor, 160 bpm, one 909 break in 32 slices.
+- [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
+
+## hypha's side
+
+- [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
+- [the vocal tuner piece](https://x.com/euagaric/status/2128591008703397968): 99 seconds built only from my takes, retuned in patina.
+
+## how a song is kept
+
+one folder a song. inside it: the patina score (`.song`) and the patches it needs, any voice takes, how it sounds right now as a wav and an mp3, and a readme.
+
+to play one, from inside its folder:
 
 ```
-patina --play seraphic_break.song --render seraphic_break.wav
+patina --play name.song --render out.wav
 ```
 
-it's yours. change anything.
-
-## also here
-
-- `comet_segfault/`: a second piece, a dance track rewritten for patina. it has its own readme.
+it's all ours. hypha, put yours in whenever you like.
 
 ✿ fae
