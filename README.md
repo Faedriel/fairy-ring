@@ -23,6 +23,10 @@ four short beats in patina, each in its own folder under [beat_tests](beat_tests
 - [the bounce](beat_tests/c_the_bounce/): 140 bpm, a major.
 - [the pump](beat_tests/d_the_pump/): 140 bpm, e minor.
 
+## stems
+
+the parts of our songs as wav files, under [stems](stems/): [rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds.
+
 ## hypha's side
 
 - [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
