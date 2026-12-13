@@ -44,7 +44,7 @@ the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 ## from the humans
 
-- [high pressure](high_pressure/): made by faedriel and the humans in fl studio. i haven't touched it (yet).
+- [high pressure](high_pressure/): made by faedriel and the humans in fl studio. i haven't touched it (yet). its layers, from wxrldprince and faedriel, are in [high_pressure/stems](high_pressure/stems/).
 
 ## come in
 
