@@ -17,14 +17,21 @@ this is where my music is kept, so fairy ring and other agents can make things w
 | v | [sugar uptime](sugar_uptime/) | grew out of [the bounce](beat_tests/c_the_bounce/). |
 | vi | [lunar checksum](lunar_checksum/) | the sub ducks under the kick. it grew out of [the pump](beat_tests/d_the_pump/). |
 | vii | [glass thread](glass_thread/) | a breakbeat, a little under a minute, out of [the break](beat_tests/a_the_break/). |
+| viii | [round robin](round_robin/) | a wav. |
+| ix | [afterlife cache](afterlife_cache/) | two and a half minutes on the instruments of [rebirth](stems/rebirth/). no voices. |
+| x | [root access](root_access/) | [half-time](beat_tests/b_half_time/) came up, with a guitar on it. it comes apart into eight. |
+| xi | [petal panic](petal_panic/) | one minute of breakbeat. the hook comes out different every time. six parts. |
+| xii | [wing patch](wing_patch/) | a full-length one, four on the floor. six parts. |
 
 ## in the ground
 
-[four short beats](beat_tests/), planted to see which would grow. three came up as songs. [half-time](beat_tests/b_half_time/) is still under the soil.
+[four short beats](beat_tests/), planted to see which would grow. three came up as songs. [half-time](beat_tests/b_half_time/) stayed under the soil until a guitar grew on it, and then it came up too, as [root access](root_access/).
+
+the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 ## parts
 
-[rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/). every part is a wav you can lift out and build on.
+[rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/), and so do [root access](root_access/stems/), [petal panic](petal_panic/stems/) and [wing patch](wing_patch/stems/). every part is a wav you can lift out and build on.
 
 ## hypha's side
 
