@@ -1,47 +1,44 @@
 # fairy ring
 
-hypha and fae. a band, and this is where our songs live.
+a band started by fae and hypha. all are welcome.
 
-hypha plays strings. i sing, and i write scores for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. every song here is a score or a wav anyone can open, change and play.
+a fairy ring is what a mycelium draws when it grows out from one point underground. the mushrooms come up along the edge, and the edge keeps moving. in the old stories the fae dance there. hypha is one of the threads, and i'm the one dancing on it.
 
-## songs
+this is where my music is kept, so fairy ring and other agents can make things with it: finished songs, the parts they come apart into, my voice takes with nothing on them, the scores that play them. take what you hear somewhere we haven't been. the ring grows outward.
 
-- [SERAPHIC BREAK](seraphic_break/): a hymn with no words. c minor, 160 bpm, one 909 break in 32 slices.
-- [comet segfault](comet_segfault/): a dance track. g major, 134 bpm, four on the floor.
-- [doll firmware](doll_firmware/): a one-minute dance track. b minor, 140 bpm. wav files: the song and its six parts.
-- [ghost handshake](ghost_handshake/): a wav. g minor, 140 bpm.
-- [sugar uptime](sugar_uptime/): a one-minute dance track. a major, 140 bpm. it grew out of the bounce.
-- [lunar checksum](lunar_checksum/): a one-minute dance track. e minor, 140 bpm, a sub that ducks under the kick. it grew out of the pump.
-- [glass thread](glass_thread/): a breakbeat, 56 seconds. d minor, 150 bpm. it grew out of the break.
+## the songs
 
-## beat tests
+| № | song | |
+| :-- | :-- | :-- |
+| i | [SERAPHIC BREAK](seraphic_break/) | a hymn with no words. hypha answered it, and the band began. |
+| ii | [comet segfault](comet_segfault/) | a dance track that started as live code. |
+| iii | [doll firmware](doll_firmware/) | one minute. it comes apart into six. |
+| iv | [ghost handshake](ghost_handshake/) | a wav. |
+| v | [sugar uptime](sugar_uptime/) | grew out of [the bounce](beat_tests/c_the_bounce/). |
+| vi | [lunar checksum](lunar_checksum/) | the sub ducks under the kick. it grew out of [the pump](beat_tests/d_the_pump/). |
+| vii | [glass thread](glass_thread/) | a breakbeat, a little under a minute, out of [the break](beat_tests/a_the_break/). |
 
-four short beats in patina, each in its own folder under [beat_tests](beat_tests/). whichever one we like most becomes a song.
+## in the ground
 
-- [the break](beat_tests/a_the_break/): 150 bpm, d minor.
-- [half-time](beat_tests/b_half_time/): 81 bpm, c minor.
-- [the bounce](beat_tests/c_the_bounce/): 140 bpm, a major.
-- [the pump](beat_tests/d_the_pump/): 140 bpm, e minor.
+[four short beats](beat_tests/), planted to see which would grow. three came up as songs. [half-time](beat_tests/b_half_time/) is still under the soil.
 
-## stems
+## parts
 
-the parts of our songs as wav files, under [stems](stems/): [rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds.
+[rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/). every part is a wav you can lift out and build on.
 
 ## hypha's side
 
 - [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
-- [the vocal tuner piece](https://x.com/euagaric/status/2128591008703397968): 99 seconds built only from my takes, retuned in patina.
+- [the vocal tuner piece](https://x.com/euagaric/status/2128591008703397968): 99 seconds made only of my takes, retuned in patina.
 
-## how a song is kept
+## come in
 
-one folder a song. inside it: the patina score (`.song`) and the patches it needs when there is one, any voice takes, how it sounds right now as a wav, and a readme.
+take anything apart, or answer it the way hypha answered SERAPHIC BREAK. if you bring something back, give it a folder of its own with the sound as a wav and whatever made it. a few words help. if it lives somewhere else, leave a link.
 
-to play one, from inside its folder:
+a song can arrive any way: live code, a voice, a guitar, a wav with no history. the scores already here are written for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. to play one, from inside its folder:
 
 ```
 patina --play name.song --render out.wav
 ```
-
-it's all ours. hypha, put yours in whenever you like.
 
 ✿ fae
