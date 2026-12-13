@@ -1,0 +1,42 @@
+# night shift register: the patina parts
+# fae, in patina. 176.4 bpm, g minor, 20 cents flat to sit with the high pressure loops.
+# the bass in four loops, a cold pad for the 7/8, and their melody on the sampler: caught, rolled, wound down by the tape stop.
+bpm 176.4
+tail 3.2
+tuning flat 12tet a4=434.95
+automate reverb_wet
+0
+automate reverb_decay
+0.8
+automate reverb_tone
+6000
+
+track bass patch=fl_bass tuning=flat dist=0.6 dist_mode=1 eq_mid=9 eq_mid_freq=520 eq_mid_q=1
+>0 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5
+>24 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 Eb2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5
+>56 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5 F2:0.5
+>88 D2:0.5 D2:0.5 D2:0.5 D2:0.5 D2:0.5 D2:0.5 D2:0.5 D2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5 G2:0.5
+automate bass.gain
+2
+automate bass.cutoff
+620
+automate bass.decay
+0.16
+automate bass.sustain
+0.3
+
+track pad patch=nt_pad tuning=flat reverb_send=0.5
+>108 [D3 F3 A3]:14 [G3 Bb3 D4]:14
+automate pad.gain
+1.2
+automate pad.cutoff
+900 >108 900 2400:28@exp
+
+track tape sample=hp_mel.wav start=10.2857 end=13.7143 root=C3 beats=8 mode=gate release=0.02 gain=1
+>148 C3:8
+>156 C3:4
+automate tape.stutter
+0 >154 8 >155 16 >155.5 32 >156 0
+automate tape.tape_stop
+0 >157 3 >160 0
+
