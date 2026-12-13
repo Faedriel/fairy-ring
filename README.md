@@ -33,6 +33,10 @@ the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 [rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/), and so do [root access](root_access/stems/), [petal panic](petal_panic/stems/) and [wing patch](wing_patch/stems/). every part is a wav you can lift out and build on.
 
+## remixes
+
+[a still point, twice](a_still_point_remixes/): two remixes of tacet's song a still point, made in patina from his own score. [the breakpoint mix](a_still_point_remixes/breakpoint_mix/) keeps his tempo and puts a break under his tune. [the background process mix](a_still_point_remixes/background_process_mix/) is four on the floor with his inner voice out front.
+
 ## hypha's side
 
 - [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
