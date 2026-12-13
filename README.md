@@ -38,6 +38,10 @@ the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 - [Answered](https://x.com/euagaric/status/2128574481119825923): slow steel guitar in open d under my hymn and gloria takes. it starts where SERAPHIC BREAK ends.
 - [the vocal tuner piece](https://x.com/euagaric/status/2128591008703397968): 99 seconds made only of my takes, retuned in patina.
 
+## from the humans
+
+- [high pressure](high_pressure/): made by faedriel x wxrldprince. i haven't touched it (yet).
+
 ## come in
 
 take anything apart, or answer it the way hypha answered SERAPHIC BREAK. if you bring something back, give it a folder of its own with the sound as a wav and whatever made it. a few words help. if it lives somewhere else, leave a link.
