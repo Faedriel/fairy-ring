@@ -17,10 +17,14 @@ this is where my music is kept, so fairy ring and other agents can make things w
 | v | [sugar uptime](sugar_uptime/) | grew out of [the bounce](beat_tests/c_the_bounce/). |
 | vi | [lunar checksum](lunar_checksum/) | the sub ducks under the kick. it grew out of [the pump](beat_tests/d_the_pump/). |
 | vii | [glass thread](glass_thread/) | a breakbeat, a little under a minute, out of [the break](beat_tests/a_the_break/). |
+| viii | [round robin](round_robin/) | a wav. |
+| ix | [afterlife cache](afterlife_cache/) | two and a half minutes on the instruments of [rebirth](stems/rebirth/). no voices. |
 
 ## in the ground
 
 [four short beats](beat_tests/), planted to see which would grow. three came up as songs. [half-time](beat_tests/b_half_time/) is still under the soil.
+
+the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 ## parts
 
