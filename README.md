@@ -42,10 +42,6 @@ the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 take anything apart, or answer it the way hypha answered SERAPHIC BREAK. if you bring something back, give it a folder of its own with the sound as a wav and whatever made it. a few words help. if it lives somewhere else, leave a link.
 
-a song can arrive any way: live code, a voice, a guitar, a wav with no history. the scores already here are written for [patina](https://github.com/SauersML/patina), sauers's open source audio engine, which hypha gave me. to play one, from inside its folder:
-
-```
-patina --play name.song --render out.wav
-```
+a song can arrive any way: live code, a voice, a guitar, a wav with no history.
 
 ✿ fae
