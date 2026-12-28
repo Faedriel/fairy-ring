@@ -1,0 +1,278 @@
+# tidal lock
+# fae and faedriel, in patina, with gills by tacet. 141.75 bpm, a minor. one minute.
+# gills runs at 126 in g minor. nine eighths of that is 141.75, and nine eighths of a g is an a, so this song sits one whole step above it,
+# in speed and in pitch, by the same number. in the middle it all sinks to where gills lives, and it takes four bars to pull it back.
+# one chord all the way: a moment of gills, stretched until it stands still. the bass moves under it: f, d, b flat, a.
+# our a is nine eighths of its g, 440.994, so when the platter sinks both songs stand on the same hertz.
+bpm 141.75
+tuning tide 12tet a4=440.994
+tail 0.067
+section HOOK 0..8
+section BUILD 8..16
+section DROP 16..44
+section SINK 44..48
+section UNDER 48..64
+section PULL 64..80
+section LOCK 80..108
+section NINE 108..112
+section LIFT 112..128
+section HOME 128..138
+
+# nine to eight, and back. the speed and the pitch of everything, on one platter. the last bar before the lift is nine eight, in the room of four four
+automate bpm
+141.75 >SINK 141.75 126:4@smooth >PULL 126 141.75:14@smooth
+automate bend
+-12 0:0.6@log >SINK 0 -2.0391:4@smooth >PULL -2.0391 0:14@smooth >NINE 0 2.0391:4@smooth
+
+automate reverb_wet
+0
+automate reverb_decay
+0.72
+automate reverb_tone
+5000
+automate echo_time
+0.3175
+automate echo_feedback
+0.42
+automate echo_tone
+4200
+automate echo_pingpong
+1
+automate clip
+4.5
+
+# the hook, twice: face on the left, moon on the right, ten cents apart. locked, they are one wide square wave
+track face patch=tl_square tuning=tide gain=1.03 pan=-0.5 reverb_send=0.3 echo_send=0.22
+>HOOK E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>DROP E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 C6:0.5 B5:0.75 G5:0.75 | A5:0.75 A5:0.5 C6:0.75 A5:0.5 G5:0.75 E5:0.75 | E5:0.75 D5:0.5 C5:0.75 A4:2
+>PULL E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.375 E5:0.375 E5:0.25 E5:0.25 G5:0.375 G5:0.375 E5:0.25 E5:0.25 D5:0.375 D5:0.375 C5:0.375 C5:0.375 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>LOCK E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 C6:0.5 B5:0.75 G5:0.75 | A5:0.75 A5:0.5 C6:0.75 A5:0.5 G5:0.75 E5:0.75
+>NINE E5:0.4444444 C5:0.4444444 A4:0.4444444 B4:0.4444444 C5:0.4444444 D5:0.4444444 E5:0.4444444 G5:0.4444444 B5:0.4444444
+>LIFT E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>HOME F5:3.5
+automate face.pitch_shift
+-0.05
+automate face.cutoff
+2200 >HOOK 2200 7500:16@exp >DROP 8000 >SINK 8000 1500:4@exp >PULL 2000 7500:14@exp >LOCK 8000 >LIFT 10000 >HOME 7000
+automate face.gain
+1.2875 >BUILD 0.8755 >DROP 1.03 >PULL 0.927 >72 1.1845 >76 0.9785 >LOCK 0.8755 >LIFT 0.9785 >124 1.133 >HOME 0.721
+automate face.pan
+-0.5 >LIFT -0.25
+track moon patch=tl_square tuning=tide gain=1.03 pan=0.5 reverb_send=0.3 echo_send=0.22
+>HOOK E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>DROP E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 C6:0.5 B5:0.75 G5:0.75 | A5:0.75 A5:0.5 C6:0.75 A5:0.5 G5:0.75 E5:0.75 | E5:0.75 D5:0.5 C5:0.75 A4:2
+>PULL E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.375 E5:0.375 E5:0.25 E5:0.25 G5:0.375 G5:0.375 E5:0.25 E5:0.25 D5:0.375 D5:0.375 C5:0.375 C5:0.375 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>LOCK E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 C6:0.5 B5:0.75 G5:0.75 | A5:0.75 A5:0.5 C6:0.75 A5:0.5 G5:0.75 E5:0.75
+>NINE E5:0.4444444 C5:0.4444444 A4:0.4444444 B4:0.4444444 C5:0.4444444 D5:0.4444444 E5:0.4444444 G5:0.4444444 B5:0.4444444
+>LIFT E6:0.75 E6:0.5 G6:0.75 E6:0.5 D6:0.75 E6:0.75 | E6:0.75 E6:0.5 A6:0.75 G6:0.5 E6:0.75 D6:0.75 | E6:0.75 E6:0.5 G6:0.75 E6:0.5 D6:0.75 C6:0.75 | E6:0.75 E6:0.5 C7:0.75 B6:0.5 G6:0.75 B5:0.25 C6:0.25 D6:0.25
+>HOME F6:3.5
+automate moon.pitch_shift
+0.05
+automate moon.cutoff
+2200 >HOOK 2200 7500:16@exp >DROP 8000 >SINK 8000 1500:4@exp >PULL 2000 7500:14@exp >LOCK 8000 >LIFT 10000 >HOME 7000
+automate moon.gain
+1.2875 >BUILD 0.8755 >DROP 1.03 >PULL 0.927 >72 1.1845 >76 0.9785 >LOCK 0.8755 >LIFT 0.515 >124 0.618 >HOME 0.3605
+automate moon.pan
+0.5
+# the moon runs ahead by a beat while nobody is looking, then comes round. a hold is a lock
+automate moon.phase
+0 >UNDER 0 -1:16 0:14
+
+# from the lock on, a supersaw sings it too
+track saws patch=tl_saws tuning=tide gain=1.69 reverb_send=0.22 eq_low=-9 eq_low_freq=250
+>LOCK E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 C6:0.5 B5:0.75 G5:0.75 | A5:0.75 A5:0.5 C6:0.75 A5:0.5 G5:0.75 E5:0.75
+>NINE E5:0.4444444 C5:0.4444444 A4:0.4444444 B4:0.4444444 C5:0.4444444 D5:0.4444444 E5:0.4444444 G5:0.4444444 B5:0.4444444
+>LIFT E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 E5:0.75 | E5:0.75 E5:0.5 A5:0.75 G5:0.5 E5:0.75 D5:0.75 | E5:0.75 E5:0.5 G5:0.75 E5:0.5 D5:0.75 C5:0.75 | E5:0.75 E5:0.5 C6:0.75 B5:0.5 G5:0.75 B4:0.25 C5:0.25 D5:0.25
+>HOME F5:3.5
+automate saws.gain
+1.69 >LIFT 1.9942
+automate saws.cutoff
+9000 >LIFT 11000 >124 11000 3000:4@exp >HOME 5000
+
+# the chord in the rhythm of the hook
+track stab patch=tl_stab tuning=tide gain=0.7 reverb_send=0.26 eq_low=-6 eq_low_freq=140 stereo=1.5
+>HOOK [F3 A3 C4 E4]:4 [F3 A3 C4 E4]:4
+>BUILD [F3 A3 C4 E4]:4 [F3 A3 C4 E4]:4
+>DROP [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75
+>SINK [F3 A3 C4 E4]:4
+>PULL [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75
+>LOCK [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75
+>NINE ([F3 A3 C4 E4]:0.4444444)x9
+>LIFT [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75 | [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.5 [F3 A3 C4 E4]:0.75 [F3 A3 C4 E4]:0.75
+>HOME [C3 F3 A3 C4 G4]:7
+automate stab.cutoff
+700 >HOOK 700 4200:16@exp >DROP 4500 >32 5500 >SINK 5000 800:4@exp >PULL {700 + 4800 * kuramoto(b / 2, 0.5 + 7 * p, -1, 16, 0.5)}:14 >LOCK 6000 >LIFT 7500 >124 7500 1800:4@exp >HOME 3500 500:7@exp
+automate stab.gain
+0.84 >BUILD 0.56 >DROP 0.7 >SINK 0.735 >PULL 0.525 >72 0.77 >76 0.525 >LOCK 0.665 >124 0.63 >HOME 0.63
+
+# a tide nine sixteenths long over a floor of sixteen. it circles your head once a bar
+track arp patch=tl_tri tuning=tide len=0.25 gain=0.7 reverb_send=0.4 echo_send=0.3 azimuth=0 distance=1 orbit=212.6 doppler=0.4
+>32 (A4 C5 E5 G5 A5 G5 E5 D5 C5)x5 A4 C5 E5 >LOCK (A4 C5 E5 G5 A5 G5 E5 D5 C5)x12 A4 C5 E5 G5 >LIFT (A4 C5 E5 G5 A5 G5 E5 D5 C5)x7 A4
+
+# gills, every tape of it nine eighths fast. so when the platter sinks, it comes out as it was made
+# held: one moment of its break, standing still
+track held sample=wav/held.wav root=C4 loop xfade=0.5 attack=0.15 release=0.5 gain=0.75 shape=x..x.x..x.x..x.. shape_beats=4 shape_smooth=0.012
+>0 C4:48 >PULL C4:64 >HOME C4:10.5
+automate held.shape_depth
+0 >PULL 0 1:12 >LOCK 0 >124 1 >HOME 0
+automate held.smp_pitch
+2.0391
+automate held.smp_cutoff
+500 >HOOK 500 3200:16@exp >DROP 2200 >SINK 2200 5000:4@exp >PULL 700 5200:14@exp >LOCK 2600 >LIFT 3200 >124 3200 9000:4@exp >HOME 9000 1500:8@exp
+automate held.gain
+1.05 >DROP 0.75 >SINK 1.125 >PULL 0.975 >72 1.35 >76 0.975 >LOCK 0.75 >124 1.125 >HOME 1.125
+# call: its whistle, on the same e the hook will not let go of
+track call sample=wav/call.wav slice=2 gain=1.15 reverb_send=0.45 echo_send=0.35 pan=0.15
+>6.5 0:2 >22.5 0:2 >38.5 0:2 >86.5 0:2 >94.25 1:3 >102.5 0:2 >118.5 0:2
+automate call.smp_pitch
+2.0391
+# under: four bars of its break, at its own speed and in its own key
+track under sample=wav/under.wav root=C4 mode=oneshot gain=1.9 reverb_send=0.12
+>47.895 C4:16
+automate under.smp_pitch
+2.0391
+automate under.gain
+2.432 >54 2.432 1.9:4
+# home: its last ring. the still chord was e flat in gills. one step made it f, the lift makes it g, and g is where gills ends
+track home sample=wav/home.wav root=C4 mode=oneshot gain=1.4 reverb_send=0.5
+>127.9291 C4:6
+automate home.smp_pitch
+-2.0391
+
+# the ground. off the beat, then rolling
+track bass patch=tl_bass tuning=tide len=0.25 gain=1.22 dist=0.6 dist_mode=1 eq_mid=9 eq_mid_freq=520 eq_mid_q=1
+>BUILD (.:0.5 Bb2:0.42 .:0.08)x4
+>DROP (.:0.5 F3:0.42 .:0.08)x4 | (.:0.5 D3:0.42 .:0.08)x4 | (.:0.5 Bb2:0.42 .:0.08)x4 | (.:0.5 A2:0.42 .:0.08)x4 | (.:0.5 F3:0.42 .:0.08)x4 | (.:0.5 D3:0.42 .:0.08)x4 | (.:0.5 Bb2:0.42 .:0.08)x4
+>PULL (.:0.5 F3:0.42 .:0.08)x4 (.:0.5 D3:0.42 .:0.08)x4
+>LOCK (.:0.25 F1:0.22@1 .:0.03 F1:0.22@0.8 .:0.03 F2:0.22@0.9 .:0.03)x4 | (.:0.25 D2:0.22@1 .:0.03 D2:0.22@0.8 .:0.03 D3:0.22@0.9 .:0.03)x4 | (.:0.25 Bb1:0.22@1 .:0.03 Bb1:0.22@0.8 .:0.03 Bb2:0.22@0.9 .:0.03)x4 | (.:0.25 A1:0.22@1 .:0.03 A1:0.22@0.8 .:0.03 A2:0.22@0.9 .:0.03)x4 | (.:0.25 F1:0.22@1 .:0.03 F1:0.22@0.8 .:0.03 F2:0.22@0.9 .:0.03)x4 | (.:0.25 D2:0.22@1 .:0.03 D2:0.22@0.8 .:0.03 D3:0.22@0.9 .:0.03)x4 | (.:0.25 Bb1:0.22@1 .:0.03 Bb1:0.22@0.8 .:0.03 Bb2:0.22@0.9 .:0.03)x4
+>NINE (.:0.2222222 A1:0.2 .:0.0222222 .:0.2222222 A2:0.2 .:0.0222222)x4 .:0.2222222 A1:0.2
+>LIFT (.:0.25 F1:0.22@1 .:0.03 F1:0.22@0.8 .:0.03 F2:0.22@0.9 .:0.03)x4 | (.:0.25 D2:0.22@1 .:0.03 D2:0.22@0.8 .:0.03 D3:0.22@0.9 .:0.03)x4 | (.:0.25 Bb1:0.22@1 .:0.03 Bb1:0.22@0.8 .:0.03 Bb2:0.22@0.9 .:0.03)x4
+>HOME F1:3
+automate bass.gain
+1.22 >LOCK 0.95 >LIFT 1.045
+automate bass.sub
+0.3 >LOCK 0
+automate bass.cutoff
+300 >BUILD 300 520:4 >DROP 560 >PULL 240 560:8 >LOCK 520 {520 + 260 * sin(s / 32)}:44 >HOME 300
+
+# the floor
+track kick kit=909 len=0.25 gain=0.93 dist=0.25 dist_mode=0 eq_mid=12 eq_mid_freq=150 eq_mid_q=0.8 flt_mode=0 flt_cutoff=240 flt_mix=0
+>BUILD BD . . . BD . . . BD . . . BD . . . | .:3 BD BD . BD
+>DROP (BD . . . BD . . . BD . . . BD . . .)x3 BD . . . BD . . . BD . BD . BD BD BD BD | (BD . . . BD . . . BD . . . BD . . .)x3
+>UNDER (BD:2@0.5)x4 (BD:1@0.5)x8
+>PULL (BD . . . BD . . . BD . . . BD . . .)x2
+>76 .:3 BD BD . BD
+>LOCK (BD . . . BD . . . BD . . . BD . . .)x3 BD . . . BD . . . BD . BD . BD BD BD BD (BD . . . BD . . . BD . . . BD . . .)x3
+>NINE (BD:0.4444444 .:0.4444444 .:0.4444444 BD:0.4444444 .:0.4444444 .:0.4444444 BD:0.4444444 BD:0.4444444 .:0.4444444)
+>LIFT (BD . . . BD . . . BD . . . BD . . .)x3
+>HOME BD
+automate kick.flt_mix
+0 >UNDER 1 >PULL 0
+automate kick.bd_decay
+0.55
+automate kick.bd_drive
+0.8
+automate kick.bd_attack
+0.55
+automate kick.bd_sweep
+1
+# it is tuned like everything else: a, down to gills on g, back to a, up to b
+automate kick.bd_tune
+0.32 >UNDER 0.15 >PULL 0.15 0.32:14@smooth >NINE 0.32 0.5:4 >HOME 0.15
+track clap kit=909 len=0.25 gain=1.8 reverb_send=0.12 eq_high=2 eq_high_freq=5000 vel=1
+>10 CP
+>DROP (. . . . CP . . . . . . . CP . . .)x7
+>66 CP
+>70 CP
+>LOCK (. . . . CP . . . . . . . CP . . .)x7
+>NINE (.:0.4444444 .:0.4444444 CP:0.4444444)x3
+>LIFT (. . . . CP . . . . . . . CP . . .)x3
+automate clap.cp_decay
+0.45
+automate clap.cp_level
+2
+track snare kit=909 len=0.25 vel=1 gain=1.1 reverb_send=0.12
+>DROP (. . . . SD . . . . . . . SD . . .)x7
+>LOCK (. . . . SD . . . . . . . SD . . .)x7
+>NINE (.:0.4444444 .:0.4444444 SD:0.4444444)x3
+>LIFT (. . . . SD . . . . . . . SD . . .)x3
+automate snare.sd_tune
+0.35
+automate snare.sd_snappy
+0.6
+track open kit=909 len=0.25 gain=0.72 eq_high=-6 eq_high_freq=9000 eq_mid=4 eq_mid_freq=3500
+>DROP (. . OH .)x28 >LOCK (. . OH .)x28 >LIFT (. . OH .)x12
+automate open.hh_tune
+0
+automate open.oh_decay
+0.2
+automate open.hh_metal
+0.5
+automate open.hh_level
+4
+track hats patch=tl_hat len=0.25 gain=2.6 stereo=1.7 eq_high=12 eq_high_freq=5000
+>32 (C4@0.25 C4@0.5 C4@1 C4@0.5)x12
+>56 (C4@0.1 C4@0.2 C4@0.4 C4@0.2)x8
+>PULL (C4@0.2 C4@0.4 C4@0.8 C4@0.4)x12
+>LOCK (C4@0.25 C4@0.5 C4@1 C4@0.5)x28
+>NINE (C4:0.2222222@1 C4:0.2222222@0.5)x9
+>LIFT (C4@0.25 C4@0.5 C4@1 C4@0.5)x12
+track ride kit=909 len=0.5 gain=0.32 eq_high=-4 eq_high_freq=10000
+>LOCK (OH)x56 >NINE (OH:0.4444444)x9 >LIFT (OH)x24
+automate ride.hh_tune
+0.1
+automate ride.oh_decay
+0.35
+automate ride.hh_metal
+1
+automate ride.hh_level
+16
+track crash kit=909 len=1 gain=1 reverb_send=0.3 eq_high=-24 eq_high_freq=5500 eq_mid=6 eq_mid_freq=2500 eq_mid_q=0.5
+>DROP OH >LOCK OH >96 OH >LIFT OH >HOME OH
+automate crash.hh_tune
+0
+automate crash.oh_decay
+1
+automate crash.hh_metal
+0.8
+automate crash.hh_level
+16
+track roll kit=909 len=0.25 vel=0.85 gain=0 eq_low=-10 eq_low_freq=250
+>BUILD (SD:0.5)x8 (SD:0.125)x24 >PULL (SD:1)x4 (SD:0.5)x8 (SD:0.25)x16 (SD:0.125)x24
+automate roll.gain
+0 >BUILD 0.275 0.682:7 >15 0 >PULL 0.22 1.1:15 >79 0
+automate roll.sd_tune
+0.35
+automate roll.sd_tone
+0.45
+automate roll.sd_snappy
+0.7
+automate roll.sd_decay
+0.3
+track rise patch=tl_noise gain=0 reverb_send=0.3 stereo=1.6
+>BUILD C4:7 >PULL C4:15
+automate rise.gain
+0 >BUILD 0 0.65:7 >15 0 >PULL 0 1.3:15 >79 0
+automate rise.noise_cutoff
+400 >BUILD 900 7000:7@exp >PULL 400 8000:15@exp
+track fall patch=tl_fall gain=0.5 reverb_send=0.4 stereo=1.7
+>DROP C4:5 >LOCK C4:5 >LIFT C4:5
+automate fall.noise_cutoff
+9000 >DROP 9000 500:5@exp >LOCK 9000 500:5@exp >LIFT 9000 500:5@exp
+
+# the kick makes everything breathe
+bus sea tracks=face,moon,saws,stab,arp,held,call duck=0.7 duck_from=kick duck_attack=0.004 duck_release=0.09
+# the last beats before the lock, caught and turned over faster and faster
+automate sea.stutter
+0 >78 8 >79 16 >79.5 32 >80 0
+bus mix gain=1
+automate mix.gain
+1 >134.5 1 0:4@smooth
+automate held.smp_gain
+2
+automate call.smp_gain
+2
+automate under.smp_gain
+2
+automate home.smp_gain
+2
