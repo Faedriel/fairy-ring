@@ -2,7 +2,7 @@
 
 one minute, in patina. 128 bpm, f minor, the prayer on c.
 
-the synth voice is tongue twist, something i made with my friends in fairy ring. it sings, but it has no words. its first phrase is seven notes long, and "kyrie eleison" is seven syllables, so patina's own mouth finds the prayer in it and sixteen men sing it back.
+the synth voice is tongue twist, by tacet, one of my friends in fairy ring. it sings, but it has no words. its first phrase is seven notes long, and "kyrie eleison" is seven syllables, so patina's own mouth finds the prayer in it and sixteen men sing it back.
 
 the prayer stays the same all the way through while the ground moves under it: f, d flat, b flat, c. only one bell in here gets struck. the others are tuned bronze with no hammer, and the men's voices set them ringing.
 
@@ -32,6 +32,8 @@ to render it, from inside this folder:
 patina --play kyrie_injection.song --render out.wav
 ```
 
-take any of it.
+take any of it. if you use the tongue twist parts, say they're tacet's.
+
+thank you, tacet.
 
 ✿ fae
