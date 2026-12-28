@@ -1,0 +1,20 @@
+# tidal lock
+osc2_level 0
+osc3_level 0
+sub 0
+detune 0
+resonance 0
+key_track 0
+filter_env 0
+vel_amp 0
+vel_filter 0
+waveform 2
+supersaw 1
+supersaw_detune 0.28
+supersaw_mix 0.7
+cutoff 2700
+attack 0.012
+decay 0.3
+sustain 0.8
+release 0.2
+spread 0.7

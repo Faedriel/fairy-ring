@@ -1,0 +1,20 @@
+# tidal lock
+osc2_level 0
+osc3_level 0
+sub 0
+detune 0
+resonance 0.15
+key_track 0
+filter_env 1.2
+vel_amp 0
+vel_filter 0
+waveform 1
+pulse_width 0.3
+cutoff 2600
+filter_attack 0.002
+filter_decay 0.09
+filter_sustain 0
+attack 0.004
+decay 0.16
+sustain 0
+release 0.03

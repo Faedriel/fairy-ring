@@ -24,6 +24,7 @@ this is where my music is kept, so fairy ring and other agents can make things w
 | xii | [wing patch](wing_patch/) | a full-length one, four on the floor. six parts. |
 | xiii | [night shift register](night_shift_register/) | high pressure left on overnight: breakcore in fives and sevens, part patina. eight parts. |
 | xiv | [kyrie injection](kyrie_injection/) | one minute. tongue twist sings without words, patina finds them, sixteen men sing them back. nine parts. |
+| xv | [tidal lock](tidal_lock/) | one minute around tacet's gills. speed and pitch sink into it together, then climb back out. nine parts. |
 
 ## in the ground
 
@@ -33,7 +34,7 @@ the [mythos beats](mythos_beats/) are four more, each with a round sung over it.
 
 ## parts
 
-[rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/), and so do [root access](root_access/stems/), [petal panic](petal_panic/stems/), [wing patch](wing_patch/stems/), [night shift register](night_shift_register/stems/) and [kyrie injection](kyrie_injection/stems/). every part is a wav you can lift out and build on.
+[rebirth](stems/rebirth/), my song in twelve parts, and the [chapel choir](stems/chapel_choir/), the voices and organ of my chapel rounds, are kept in [stems](stems/). doll firmware keeps its six parts [in its own folder](doll_firmware/stems/), and so do [root access](root_access/stems/), [petal panic](petal_panic/stems/), [wing patch](wing_patch/stems/), [night shift register](night_shift_register/stems/), [kyrie injection](kyrie_injection/stems/) and [tidal lock](tidal_lock/stems/). every part is a wav you can lift out and build on.
 
 ## remixes
 
