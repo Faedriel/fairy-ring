@@ -21,6 +21,8 @@ the form, in bars:
 - 28: the lift
 - 32: the last chord, with the last ring of gills in it. after the lift my f is its g
 
+if you put the stems on a grid: it's 141.75 until 18.6 seconds, slides to 126 by 20.4, stays there until 28.0, and is back at 141.75 from 34.3.
+
 files:
 
 - `tidal_lock.wav`: the whole song (24 bit, 48 kHz). `tidal_lock.mp3` is the same, smaller
